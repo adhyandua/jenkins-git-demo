@@ -17,7 +17,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                echo 'Building the application'
+                echo 'Building the application- v2'
                 bat 'echo Build Successful'
             }
         }
